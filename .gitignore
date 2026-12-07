@@ -1,4 +1,4 @@
-﻿.gradle/
+.gradle/
 .kotlin/
 .idea/
 **/build/
@@ -14,3 +14,10 @@ keystore.properties
 .DS_Store
 Thumbs.db
 .gradle-tmp/
+
+.gitignore.backup
+.env
+.env.*
+/captures/
+.externalNativeBuild/
+.cxx/
